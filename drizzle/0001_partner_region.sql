@@ -1,0 +1,1 @@
+ALTER TABLE "PartnerInquiry" ADD COLUMN "region" TEXT NOT NULL DEFAULT '';
